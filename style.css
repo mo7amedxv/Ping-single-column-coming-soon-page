@@ -1,0 +1,269 @@
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("fonts/LibreFranklin-VariableFont_wght.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("fonts/LibreFranklin-Italic-VariableFont_wght.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: italic;
+}
+:root {
+  --main-font: "Libre Franklin";
+  --clr-primary: hsl(223, 87%, 63%);
+  --clr-primary-hover: hsl(224, 87%, 70%);
+  --clr-primary-light: hsl(223, 100%, 88%);
+  --clr-error: hsl(354, 100%, 66%);
+  --clr-neutral: hsl(0, 0%, 59%);
+  --clr-dark: hsl(209, 33%, 12%);
+  --hover-shadow: 0 8px 20px rgba(70, 100, 210, 0.35);
+  --main-shadow: rgba(77, 124, 243, 0.288);
+  --popup-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --fw-light: 300;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --clr-white: #f2f2f2;
+  --container-width: 750px;
+  --container-padding-mobile: 1rem;
+  --main-radius: 2rem;
+  --leading-normal: 1;
+  --leading-sm: 1.3;
+  --leading-md: 1.5;
+  --leading-lg: 1.7;
+  --fs-xs: clamp(0.75rem, 0.71rem + 0.18vw, 0.875rem);
+  --fs-sm: clamp(0.875rem, 0.84rem + 0.18vw, 1rem);
+  --fs-base: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --fs-md: clamp(1.125rem, 1.09rem + 0.18vw, 1.25rem);
+  --fs-lg: clamp(1.5rem, 1.36rem + 0.71vw, 2rem);
+  --fs-xl: clamp(2rem, 1.71rem + 1.43vw, 3rem);
+  --space-3xs: clamp(0.25rem, 0.21rem + 0.18vw, 0.375rem);
+  --space-2xs: clamp(0.5rem, 0.43rem + 0.36vw, 0.75rem);
+  --space-xs: clamp(0.75rem, 0.68rem + 0.36vw, 1rem);
+  --space-sm: clamp(1rem, 0.86rem + 0.71vw, 1.5rem);
+  --space-md: clamp(1.5rem, 1.36rem + 0.71vw, 2rem);
+  --space-lg: clamp(2rem, 1.71rem + 1.43vw, 3rem);
+  --space-xl: clamp(3rem, 2.71rem + 1.43vw, 4rem);
+  --space-2xl: clamp(4rem, 3.43rem + 2.86vw, 6rem);
+  --space-3xl: clamp(6rem, 5.43rem + 2.86vw, 8rem);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: var(--main-font);
+  color: var(--clr-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+.attribution {
+  text-align: center;
+}
+.attribution a {
+  color: var(--clr-primary);
+}
+.heading {
+  color: var(--clr-neutral);
+  font-weight: var(--fw-light);
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-xs);
+}
+.highlight {
+  color: var(--clr-dark);
+  font-weight: var(--fw-bold);
+}
+.subtitle {
+  font-weight: var(--fw-light);
+  color: var(--clr-dark);
+}
+img {
+  max-width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  display: block;
+}
+
+button,
+a {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.copyright {
+  text-align: center;
+  margin: 0 auto;
+  padding-bottom: var(--space-xs);
+  color: var(--clr-neutral);
+  font-size: var(--fs-xs);
+}
+.container {
+  margin: 0 auto;
+  flex-direction: column;
+  max-width: var(--container-width);
+  padding: var(--container-padding-mobile);
+}
+.icons,
+.container {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.email-input {
+  padding: var(--space-xs) var(--space-md);
+  border: 1px solid var(--clr-primary-light);
+  width: 100%;
+  font-size: var(--fs-sm);
+  border-radius: var(--main-radius);
+}
+.input-wrapper {
+  width: 70%;
+  position: relative;
+}
+.email-input::placeholder {
+  color: var(--clr-neutral);
+  font-weight: var(--fw-light);
+}
+.email-input:focus {
+  outline: none;
+}
+i {
+  color: var(--clr-primary);
+  border-radius: 50%;
+  border: 1px solid var(--clr-primary-light);
+  display: flex !important;
+  width: 40px;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+}
+.notify-btn {
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--main-radius);
+  border: none;
+  box-shadow: 0 8px 20px var(--main-shadow);
+  background-color: var(--clr-primary);
+  color: var(--clr-white);
+  font-weight: var(--fw-semibold);
+  font-family: inherit;
+  cursor: pointer;
+  font-size: var(--fs-sm);
+}
+.notify-form {
+  display: flex;
+  margin: 0 auto;
+  gap: var(--space-3xs);
+  width: 95%;
+  align-items: center;
+  justify-content: center;
+  padding-block: var(--space-md);
+}
+header {
+  padding: var(--space-md);
+}
+.icons {
+  margin: 0 auto;
+  width: 100%;
+  gap: var(--space-3xs);
+  padding-bottom: var(--space-xs);
+}
+i:hover {
+  background-color: var(--clr-primary);
+  color: var(--clr-white);
+  border-color: var(--clr-primary);
+}
+.hero-img-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.input-wrapper:after {
+  position: absolute;
+  content: "";
+  font-style: italic;
+  color: var(--clr-error);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-light);
+  display: none;
+  top: 100%;
+  left: 5%;
+  margin-top: 4px;
+}
+.input-wrapper.error:after {
+  content: "Please provide a valid email address";
+  display: block;
+}
+.input-wrapper.error2:after {
+  content: "Whoops! It looks like you forgot to add your email";
+  display: block;
+}
+.notify-btn:hover {
+  background-color: var(--clr-primary-hover);
+  box-shadow: var(--hover-shadow);
+}
+
+.success-message {
+  font-family: var(--main-font);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  position: fixed;
+  bottom: 10%;
+  line-height: var(--leading-sm);
+  color: var(--clr-dark);
+  display: none;
+  align-items: center;
+  gap: var(--space-2xs);
+  padding: var(--space-xs) var(--space-sm);
+  margin-top: var(--space-xs);
+  background-color: var(--clr-primary-light);
+  border-radius: var(--main-radius);
+  border-left: 5px solid var(--clr-primary);
+  box-shadow: var(--popup-shadow);
+}
+.success-message::before {
+  content: "✓";
+  font-weight: var(--fw-bold);
+  color: var(--clr-primary);
+  font-size: var(--fs-base);
+}
+.success-message.active {
+  display: flex;
+}
+@media screen and (max-width: 600px) {
+  .notify-form {
+    flex-direction: column;
+    width: 100%;
+    gap: var(--space-xs);
+  }
+  .notify-btn {
+    width: 100%;
+  }
+  .input-wrapper {
+    width: 100%;
+  }
+  .input-wrapper:after {
+    position: static;
+  }
+  .heading {
+    font-size: var(--fs-lg);
+  }
+}
