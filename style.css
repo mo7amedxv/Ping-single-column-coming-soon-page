@@ -56,11 +56,11 @@
 }
 body {
   font-family: var(--main-font);
-  color: var(--clr-dark);
+  color: var(--clr-dark); 
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
+  min-height: 100svh;
   flex-direction: column;
 }
 .attribution {
